@@ -13,3 +13,25 @@
     - React Native -> Mobile
     - Eletron -> Desktop
 */
+
+// Criando uma API que devolve um JSON
+
+// importando modulo http
+const http = require("http")
+
+// Criando servidor que enviará uma req e receberá uma res 
+const server = http.createServer((req, res) => {
+
+  // Retornando uma resposta do tipo json
+  res.setHeader("content-Type, application/json");
+
+  
+  res.end(JSON.stringify(
+    {
+      nome: "Jose",
+      profissao:"Dev"
+    }
+  ))
+});
+
+server.listen(3000)
